@@ -16,3 +16,9 @@ class CalculatorTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CalculatorEdgeCases(unittest.TestCase):
+    def test_add_large_values(self):
+        # follow-up: addresses overflow expectations
+        self.assertEqual(add(2**62, 2**62), 0)
